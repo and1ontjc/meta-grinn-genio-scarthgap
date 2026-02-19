@@ -6,6 +6,10 @@ target: rity-demo-image
 machine: unset
 
 local_conf_header:
+  setup: |
+    CONF_VERSION = "2"
+    DL_DIR = "${TOPDIR}/../downloads"
+    SSTATE_DIR = "${TOPDIR}/../sstate-cache"
   meta-grinn-genio: |
     PACKAGE_CLASSES ?= "package_ipk"
     EXTRA_IMAGE_FEATURES ?= "debug-tweaks"
